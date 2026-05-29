@@ -1,0 +1,59 @@
+{
+  "greeting": "👋 Welcome to Alchemy Research & Analytics. I'm Fia, here to assist you with any questions or support you may need. How can I help today?",
+  "ctaTitle": "Need more assistance?",
+  "ctaButtonLabel": "Connect With Our Team",
+  "successMessage": "Thank you for sharing your details. Our team will review your requirement and get back to you shortly with the next steps.",
+  "leadPrompt": "Please share your details below, and one of our executives will reach out to you shortly.",
+  "aiPlaceholderTitle": "AI Assist Preview",
+  "aiPlaceholderDescription": "This space is architected for a future OpenAI-powered assistant. For now, the AI experience is intentionally disabled while the lead capture and guided support flow handles current website conversations.",
+  "questions": [
+    {
+      "id": "services",
+      "label": "What services does Alchemy offer?",
+      "question": "What services does Alchemy Research & Analytics offer?",
+      "answer": "Alchemy Research & Analytics provides research, analytics, valuation, and transaction support services to investment banks, private equity firms, corporates, consulting firms, and strategy teams. Our core services include company deep dives, industry research, market studies, buyer / investor universe development, CIM and pitch deck support, valuation support, financial research, competitive benchmarking, and ongoing research assistance."
+    },
+    {
+      "id": "clients",
+      "label": "Who does Alchemy work with?",
+      "question": "Who does Alchemy typically work with?",
+      "answer": "We work with investment banks, private equity and venture capital firms, independent sponsors, corporates, consulting firms, and advisory teams that require high-quality research and analytical support. We typically support clients when they need additional execution bandwidth, faster turnaround, or specialised research capability across live projects, transactions, and strategic initiatives."
+    },
+    {
+      "id": "projects",
+      "label": "What projects can Alchemy support?",
+      "question": "What kind of projects can Alchemy support?",
+      "answer": "Alchemy can support a wide range of business, investment, and transaction-related projects, including company profiles, market and industry reports, target screening, investor lists, competitive landscape analysis, commercial due diligence support, valuation analysis, financial benchmarking, pitch materials, CIM support, newsletters, and sector trackers."
+    },
+    {
+      "id": "urgent",
+      "label": "Can Alchemy support urgent projects?",
+      "question": "Can Alchemy support urgent or time-sensitive projects?",
+      "answer": "Yes. Alchemy supports both planned and urgent research requirements. Depending on the project scope and complexity, we can provide quick-turnaround support for company overviews, industry snapshots, buyer / investor lists, benchmarking, market research, and financial analysis. For urgent requirements, we recommend sharing the brief, expected output, timeline, and available source materials so our team can assess feasibility quickly."
+    },
+    {
+      "id": "pricing",
+      "label": "What are Alchemy’s pricing models?",
+      "question": "What are Alchemy’s pricing models?",
+      "answer": "Alchemy offers flexible pricing models depending on the nature, scale, and duration of the engagement.\n\nAd-hoc project support:\nFor one-off or flexible project requirements, our rate is US$30 per analyst hour.\n\nFTE / dedicated analyst model:\nFor ongoing support, we offer a Full-Time Equivalent model at US$3,200 per month, covering 160 analyst hours per month.\n\n3-month trial offer:\nClients can opt for a 3-month trial covering 480 analyst hours in total, calculated as 160 hours per month for 3 months. Any unutilised hours during the trial period will be held as credit and can be used by the client within the following 9 months."
+    },
+    {
+      "id": "estimate",
+      "label": "Want to estimate project effort / cost?",
+      "question": "Want to estimate project effort / cost?",
+      "answer": "ESTIMATE_PANEL"
+    },
+    {
+      "id": "engagement",
+      "label": "How does a typical engagement start?",
+      "question": "How does a typical engagement start?",
+      "answer": "A typical engagement starts with a short discussion to understand the client’s requirement, expected output, timeline, sector / geography, and preferred engagement model. Based on this, Alchemy can suggest the most suitable approach, estimate the required analyst hours, and align on deliverables before the work begins. For live or confidential projects, clients may also share available materials such as a brief, model, CIM, deck, target list, or data file."
+    },
+    {
+      "id": "connect",
+      "label": "Want to connect with our team?",
+      "question": "Want to connect with our team?",
+      "answer": "Please share your details below, and one of our executives will reach out to you shortly."
+    }
+  ]
+}

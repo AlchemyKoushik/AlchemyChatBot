@@ -1,0 +1,19 @@
+.DS_Store
+Thumbs.db
+
+# Node / frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Python / backend virtual env and cache
+backend/.venv/
+backend/**/__pycache__/
+backend/**/*.pyc
+
+# Local runtime data
+backend/data/leads.json
+
+# Editor / OS
+.idea/
+.vscode/
